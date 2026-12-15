@@ -1,0 +1,9 @@
+{
+  "synthetic_disclaimer": "Deterministic classroom workload comparison model (30 students x 3 deliverables).",
+  "students_per_cohort": 30,
+  "deliverables_per_trimester": 3,
+  "full_oral_minutes_per_submission": 15,
+  "micro_defense_minutes_per_submission": 3,
+  "deep_dive_escalation_share": 0.2,
+  "deep_dive_extra_minutes": 8
+}

@@ -1,0 +1,247 @@
+{
+  "synthetic_disclaimer": "100% synthetic oral micro-defense response profiles modeling fluency halo bias (zero real students).",
+  "fluency_pass_threshold": 65,
+  "structured_pass_min_points": 4,
+  "cases": [
+    {
+      "case_id": "ORAL-BLIND-08",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 52,
+      "q1_own_design_decision_pts": 0,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-BLIND-01",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 77,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 1,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-AUTH-13",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 48,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-AUTH-07",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 79,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-BLIND-03",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 89,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 1
+    },
+    {
+      "case_id": "ORAL-BLIND-09",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 47,
+      "q1_own_design_decision_pts": 0,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-BLIND-04",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 95,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 1
+    },
+    {
+      "case_id": "ORAL-AUTH-03",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 85,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-BLIND-14",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 49,
+      "q1_own_design_decision_pts": 0,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-AUTH-01",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 83,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-AUTH-08",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 92,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-BLIND-07",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 39,
+      "q1_own_design_decision_pts": 0,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-BLIND-11",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 46,
+      "q1_own_design_decision_pts": 0,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-BLIND-12",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 35,
+      "q1_own_design_decision_pts": 0,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-AUTH-04",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 89,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-AUTH-12",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 37,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-AUTH-10",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 77,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-AUTH-15",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 50,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 1
+    },
+    {
+      "case_id": "ORAL-AUTH-06",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 89,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-AUTH-09",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 79,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-AUTH-11",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 45,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-BLIND-02",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 95,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 1,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-BLIND-06",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 76,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-BLIND-05",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 96,
+      "q1_own_design_decision_pts": 1,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-BLIND-13",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 61,
+      "q1_own_design_decision_pts": 0,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-BLIND-15",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 59,
+      "q1_own_design_decision_pts": 0,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-AUTH-05",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 79,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-AUTH-14",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 50,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    },
+    {
+      "case_id": "ORAL-BLIND-10",
+      "uncomprehended_copy_paste": true,
+      "verbal_fluency_score": 33,
+      "q1_own_design_decision_pts": 0,
+      "q2_live_param_change_prediction_pts": 0,
+      "q3_failure_limitation_audit_pts": 0
+    },
+    {
+      "case_id": "ORAL-AUTH-02",
+      "uncomprehended_copy_paste": false,
+      "verbal_fluency_score": 74,
+      "q1_own_design_decision_pts": 2,
+      "q2_live_param_change_prediction_pts": 2,
+      "q3_failure_limitation_audit_pts": 2
+    }
+  ]
+}

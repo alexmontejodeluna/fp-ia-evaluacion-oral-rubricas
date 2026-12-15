@@ -1,0 +1,246 @@
+{
+  "synthetic_disclaimer": "100% synthetic assignment design specs (seed=20261215).",
+  "min_words_baseline": 40,
+  "tasks": [
+    {
+      "task_id": "TASK-VULN-08",
+      "word_count": 100,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": false,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_failure_audit"
+    },
+    {
+      "task_id": "TASK-OK-08",
+      "word_count": 152,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-OK-03",
+      "word_count": 172,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-VULN-11",
+      "word_count": 165,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": false,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_tradeoff_defense"
+    },
+    {
+      "task_id": "TASK-OK-07",
+      "word_count": 191,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-OK-12",
+      "word_count": 206,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-OK-06",
+      "word_count": 177,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-VULN-12",
+      "word_count": 108,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": false,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_tradeoff_defense"
+    },
+    {
+      "task_id": "TASK-OK-04",
+      "word_count": 144,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-OK-10",
+      "word_count": 191,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-OK-01",
+      "word_count": 155,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-OK-09",
+      "word_count": 178,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-OK-02",
+      "word_count": 125,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-VULN-06",
+      "word_count": 163,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": false,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_failure_audit"
+    },
+    {
+      "task_id": "TASK-VULN-01",
+      "word_count": 28,
+      "has_unique_seed_or_dataset": false,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "under_min_words"
+    },
+    {
+      "task_id": "TASK-OK-11",
+      "word_count": 127,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-VULN-03",
+      "word_count": 165,
+      "has_unique_seed_or_dataset": false,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_unique_dataset_seed"
+    },
+    {
+      "task_id": "TASK-OK-05",
+      "word_count": 175,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": false,
+      "defect_type": "resilient_authentic"
+    },
+    {
+      "task_id": "TASK-VULN-10",
+      "word_count": 186,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": false,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_oral_traceability"
+    },
+    {
+      "task_id": "TASK-VULN-04",
+      "word_count": 128,
+      "has_unique_seed_or_dataset": false,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_unique_dataset_seed"
+    },
+    {
+      "task_id": "TASK-VULN-02",
+      "word_count": 35,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": false,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "under_min_words"
+    },
+    {
+      "task_id": "TASK-VULN-07",
+      "word_count": 131,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": false,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_failure_audit"
+    },
+    {
+      "task_id": "TASK-VULN-05",
+      "word_count": 106,
+      "has_unique_seed_or_dataset": false,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": true,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_unique_dataset_seed"
+    },
+    {
+      "task_id": "TASK-VULN-09",
+      "word_count": 126,
+      "has_unique_seed_or_dataset": true,
+      "requires_failure_audit": true,
+      "includes_3min_oral_traceability": false,
+      "requires_tradeoff_justification": true,
+      "is_vulnerable_expected": true,
+      "defect_type": "missing_oral_traceability"
+    }
+  ]
+}
