@@ -2,7 +2,7 @@
 
 **Alejandro Montejo de Luna** · Planificación docente de una entrega de IA · [Licencia MIT](../LICENSE)
 
-[Descargar HTML para usar sin conexión](https://github.com/alexmontejodeluna/fp-ia-evaluacion-oral-rubricas/raw/refs/heads/main/docs/index.html) · [Ejemplo reproducible](ejemplo.json) · [Rúbrica de la defensa](../docs/protocolo_microdefensa_3min.md)
+**[Abrir la demo](https://alexmontejodeluna.github.io/fp-ia-evaluacion-oral-rubricas/)** · [Descargar HTML para usar sin conexión](https://github.com/alexmontejodeluna/fp-ia-evaluacion-oral-rubricas/raw/refs/heads/main/docs/index.html) · [Ejemplo reproducible](ejemplo.json) · [Rúbrica de la defensa](../docs/protocolo_microdefensa_3min.md)
 
 ## Para la reunión docente
 
@@ -61,3 +61,7 @@ node turnos/comprobar.cjs
 [La prueba independiente](../tests/test_turnos.py) enumera los repartos de las seis ampliaciones en una clase menos e intenta llenar el resto con defensas. Para un reparto de ampliaciones fijo, colocar cada defensa cuanto antes no retrasa la autorización de ninguna ampliación. Comprueba 26 capacidades útiles × 3 tiempos de registro × 7 valores de disponibilidad = 546 casos. El [control de la interfaz](comprobar.cjs) recorre las 16 duraciones de clase, 11 tiempos de inicio, 3 de registro y 7 valores de disponibilidad. Verifica los 36 turnos de cada una de las 3.696 configuraciones, la ausencia de solapamientos y los límites de clase. Varias configuraciones tienen la misma capacidad útil.
 
 Para regenerar el HTML independiente y el resumen, ejecutar `python turnos/planificar.py`. Los controles modifican los supuestos de horario. El tamaño del grupo, la duración de las intervenciones y las seis reservas son fijos en esta actividad.
+
+![Horario sintético. Se necesitan cinco clases con todas las defensas al principio. Adelantar dos ampliaciones ya confirmadas a la tercera clase permite terminar en cuatro.](agenda.png)
+
+[Gráfico reproducible](grafico.ps1) · En PowerShell 7 para Windows, ejecuta `./turnos/grafico.ps1` después de comprobar el ejemplo. Cada franja representa el tiempo útil de una sola clase.

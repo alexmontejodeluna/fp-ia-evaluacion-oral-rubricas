@@ -5,7 +5,7 @@
 
 ## ¿Caben 174 minutos de turnos en 176 minutos disponibles?
 
-**Alejandro Montejo de Luna** · [Guía, caso de IA y solución](turnos/README.md) · [Descargar el planificador sin conexión](https://github.com/alexmontejodeluna/fp-ia-evaluacion-oral-rubricas/raw/refs/heads/main/docs/index.html)
+**Alejandro Montejo de Luna** · **[Abrir la demo](https://alexmontejodeluna.github.io/fp-ia-evaluacion-oral-rubricas/)** · [Guía, caso de IA y solución](turnos/README.md) · [Descargar el planificador sin conexión](https://github.com/alexmontejodeluna/fp-ia-evaluacion-oral-rubricas/raw/refs/heads/main/docs/index.html)
 
 Con 30 defensas y 6 ampliaciones simuladas, dejar todas las ampliaciones para el final obliga a reservar una quinta clase. Si dos ya están confirmadas tras las dos primeras clases, el ejemplo cabe en cuatro sin acortar ninguna intervención. Cambia el tiempo de inicio, comprueba los huecos y descarga los turnos en CSV. El planificador trabaja sin nombres ni notas.
 
