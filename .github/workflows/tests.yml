@@ -27,3 +27,8 @@ jobs:
         run: pytest -q
       - name: Verify saved benchmark artifacts
         run: oral-eval-kit verify-saved
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Validate classroom schedules in the offline simulator
+        run: node turnos/comprobar.cjs

@@ -3,6 +3,16 @@
 [![tests](https://github.com/alexmontejodeluna/fp-ia-evaluacion-oral-rubricas/actions/workflows/tests.yml/badge.svg)](https://github.com/alexmontejodeluna/fp-ia-evaluacion-oral-rubricas/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+## ¿Caben 174 minutos de turnos en 176 minutos disponibles?
+
+**Alejandro Montejo de Luna** · [Guía, caso de IA y solución](turnos/README.md) · [Descargar el planificador sin conexión](https://github.com/alexmontejodeluna/fp-ia-evaluacion-oral-rubricas/raw/refs/heads/main/docs/index.html)
+
+Con 30 defensas y 6 ampliaciones simuladas, dejar todas las ampliaciones para el final obliga a reservar una quinta clase. Si dos ya están confirmadas tras las dos primeras clases, el ejemplo cabe en cuatro sin acortar ninguna intervención. Cambia el tiempo de inicio, comprueba los huecos y descarga los turnos en CSV. El planificador trabaja sin nombres ni notas.
+
+## Kit docente de partida
+
+Los resultados de la tabla son comprobaciones sobre casos construidos. En particular, ambos perfiles de respuesta oral son simulados. Las tasas de acierto del ejemplo no constituyen una validación con alumnado real.
+
 Kit práctico de **6 horas (3 sesiones × 2 h)** para claustros de Formación Profesional y docencia técnica que aborda la alternativa constructiva a los detectores automáticos de IA: **enunciados resistentes a copia directa** y **micro-defensas orales estructuradas de 3 minutos** viables dentro de la carga real de profesorado.
 
 ![Resumen reproducible de evaluación auténtica y micro-defensas orales](assets/authentic_eval_overview.png)
